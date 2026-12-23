@@ -34,7 +34,7 @@
 <main>
 
 <h1>《偏旁消消乐》隐私政策</h1>
-<p class="meta">生效日期：2026 年 12 月 23 日　|　版本：v2　|　适用版本：0.1.0 及以上</p>
+<p class="meta">生效日期：2026 年 12 月 23 日　|　版本：v2　|　适用版本：1.0.0 及以上</p>
 
 <div class="note">
   <strong>摘要：</strong>本游戏以 TapTap 账号登录，并在进入游戏前完成实名认证与防沉迷核验。我们只在必要范围内处理信息：账号公开资料、成绩、广告所需的设备标识。我们不收集通讯录、短信、相册、相机、麦克风与精确位置，不向任何第三方出售你的个人信息。
@@ -85,6 +85,8 @@
   <tr><td>网络访问（INTERNET）</td><td>账号登录、实名核验、排行榜、广告请求</td><td>无法登录与进入游戏</td></tr>
   <tr><td>查看网络状态（ACCESS_NETWORK_STATE）</td><td>判断当前网络是否可用，避免请求失败</td><td>网络异常时提示不准确</td></tr>
   <tr><td>查看 Wi-Fi 状态（ACCESS_WIFI_STATE）</td><td>广告 SDK 判断网络类型</td><td>广告可能加载失败</td></tr>
+  <tr><td>震动（VIBRATE）、保持唤醒（WAKE_LOCK）、网络切换（CHANGE_NETWORK_STATE / CHANGE_WIFI_STATE）等普通权限</td><td>合成与消除时的触感反馈、广告播放期间保持屏幕、SDK 内部网络重连</td><td>无影响，系统不会弹出授权框</td></tr>
+  <tr><td>设备标识补充权限（MSA / SOTER 等由 SDK 声明的自定义权限）</td><td>由 TapSDK 与广告 SDK 用于读取设备标识、完成安全校验</td><td>系统不会弹出授权框，卸载游戏即失效</td></tr>
 </table>
 <p>本游戏<strong>不申请</strong>定位、通讯录、短信、通话记录、相册、相机、麦克风、读取已安装应用列表、读取或写入外部存储等权限。</p>
 
