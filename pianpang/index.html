@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>偏旁消消乐 · 两块偏旁，合出一个字</title>
+<meta name="description" content="偏旁消消乐是一款宣纸国风的汉字合字消除游戏。点选棋盘上的偏旁，把能合成同一个字的两块拼到一起，合对了就消掉。">
+<style>
+  :root{
+    --paper:#f7f2e6;
+    --ink:#241f18;
+    --ink-soft:#5b5348;
+    --red:#b8342a;
+    --line:#d8cdb6;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Songti SC","SimSun","Noto Serif CJK SC",serif;
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px;}
+  header{
+    padding:88px 0 56px;
+    text-align:center;
+    border-bottom:1px solid var(--line);
+    background:
+      radial-gradient(circle at 18% 22%, rgba(180,140,90,.10), transparent 45%),
+      radial-gradient(circle at 82% 78%, rgba(180,140,90,.08), transparent 50%);
+  }
+  h1{
+    font-size:56px;
+    letter-spacing:.14em;
+    margin:0 0 18px;
+    font-weight:400;
+  }
+  .sub{
+    font-size:19px;
+    letter-spacing:.32em;
+    color:var(--ink-soft);
+    margin:0;
+  }
+  .seal{
+    display:inline-block;
+    margin-top:26px;
+    padding:4px 9px;
+    background:var(--red);
+    color:#fdf8ef;
+    font-size:15px;
+    letter-spacing:.2em;
+    border-radius:3px;
+  }
+  section{padding:56px 0;border-bottom:1px solid var(--line);}
+  h2{
+    font-size:23px;
+    font-weight:400;
+    letter-spacing:.22em;
+    margin:0 0 26px;
+  }
+  h2::before{
+    content:"";
+    display:inline-block;
+    width:5px;height:5px;
+    background:var(--red);
+    margin-right:13px;
+    vertical-align:middle;
+    border-radius:50%;
+  }
+  p{margin:0 0 18px;font-size:17px;color:var(--ink);}
+  .lead{font-size:18px;}
+  .shots{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+    gap:14px;
+    margin-top:8px;
+  }
+  .shots img{
+    width:100%;
+    display:block;
+    border:1px solid var(--line);
+    border-radius:4px;
+    background:#fff;
+  }
+  ol{padding-left:0;list-style:none;counter-reset:step;margin:0;}
+  ol li{
+    counter-increment:step;
+    position:relative;
+    padding-left:42px;
+    margin-bottom:16px;
+    font-size:17px;
+  }
+  ol li::before{
+    content:counter(step);
+    position:absolute;left:0;top:2px;
+    width:26px;height:26px;line-height:26px;
+    text-align:center;
+    font-size:14px;
+    color:#fdf8ef;
+    background:var(--ink);
+    border-radius:50%;
+  }
+  .meta{font-size:15px;color:var(--ink-soft);}
+  .meta a{color:var(--red);text-decoration:none;border-bottom:1px solid rgba(184,52,42,.35);}
+  footer{
+    padding:46px 0 64px;
+    text-align:center;
+    font-size:14px;
+    color:var(--ink-soft);
+    letter-spacing:.08em;
+  }
+  @media (max-width:600px){
+    header{padding:60px 0 40px;}
+    h1{font-size:40px;}
+    .sub{font-size:16px;letter-spacing:.22em;}
+    section{padding:40px 0;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>偏旁消消乐</h1>
+    <p class="sub">两块偏旁，合出一个字</p>
+    <span class="seal">西极光工作室</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2>关于这个游戏</h2>
+    <p class="lead">汉字里一半以上是合体字。记住偏旁，就等于拿到了一把钥匙。</p>
+    <p>偏旁消消乐把常用的偏旁拆成一块块纸牌，散在棋盘上。你要做的，是把能合成同一个字的两块拼到一起。合对的那一下，字的形状就跟着记住了。</p>
+    <p>画面用宣纸和水墨，是希望它看起来像一本安静的字帖，而不只是又一个消除游戏。</p>
+  </section>
+
+  <section>
+    <h2>玩法</h2>
+    <ol>
+      <li>棋盘上散着偏旁纸牌，点一张选中它。</li>
+      <li>再点相邻的另一张，两块能拼成一个字，就合成了。</li>
+      <li>合对了消除计分，连击会有额外倍率。</li>
+      <li>每关有固定步数，在步数用完前达到目标分数。</li>
+      <li>一百余个常用字按难度分关，越往后偏旁越相近，越要看得出字的样子。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>画面</h2>
+    <div class="shots">
+      <img src="https://img-tc.tapimg.com/market/images/97f4c98e36184fb48c0cda577c83242d.png" alt="偏旁消消乐 主菜单">
+      <img src="https://img-tc.tapimg.com/market/images/6ad526a7c73db4221b49be9e9863cf6d.png" alt="偏旁消消乐 第1关开局">
+      <img src="https://img-tc.tapimg.com/market/images/eabb563fd25bdefe29bbd4bc495c09c3.png" alt="偏旁消消乐 合成偏旁">
+      <img src="https://img-tc.tapimg.com/market/images/f2c52ba736a58f2444c8fdb4e718fe75.png" alt="偏旁消消乐 玩法说明">
+    </div>
+  </section>
+
+  <section>
+    <h2>相关信息</h2>
+    <p class="meta">
+      开发与发行：西极光工作室<br>
+      运行平台：Android<br>
+      适龄提示：8 岁以上
+    </p>
+    <p class="meta">
+      <a href="privacy.html">隐私政策</a>
+      &nbsp;·&nbsp;
+      <a href="terms.html">用户协议</a>
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 西极光工作室
+</footer>
+
+</body>
+</html>
